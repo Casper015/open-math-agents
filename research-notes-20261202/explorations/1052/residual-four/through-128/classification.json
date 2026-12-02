@@ -1,0 +1,3368 @@
+{
+  "binary_exponent_range": [
+    0,
+    128
+  ],
+  "cases_by_rank": [
+    128,
+    642,
+    1654,
+    3020,
+    4463
+  ],
+  "integral_tuples_by_rank": [
+    1,
+    3,
+    8,
+    20,
+    125
+  ],
+  "outcomes_by_rank": [
+    {
+      "accepted": 1
+    },
+    {
+      "accepted": 1,
+      "base_used_twice": 1,
+      "seed_exponent_not_increased": 1
+    },
+    {
+      "accepted": 2,
+      "base_used_twice": 5,
+      "seed_exponent_not_increased": 1
+    },
+    {
+      "base_used_twice": 15,
+      "not_a_prime_power": 1,
+      "seed_exponent_not_increased": 4
+    },
+    {
+      "base_used_twice": 107,
+      "not_a_prime_power": 9,
+      "seed_exponent_not_increased": 9
+    }
+  ],
+  "per_exponent": [
+    {
+      "a": 1,
+      "cases_by_rank": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "odd_tuples_by_rank": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "overlaps": 2,
+      "solutions_by_rank": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 2,
+      "cases_by_rank": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        1,
+        2,
+        0,
+        0
+      ],
+      "overlaps": 2,
+      "solutions_by_rank": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 3,
+      "cases_by_rank": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "overlaps": 2,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 4,
+      "cases_by_rank": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "overlaps": 2,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 5,
+      "cases_by_rank": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        1,
+        2,
+        4,
+        3
+      ],
+      "overlaps": 4,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 6,
+      "cases_by_rank": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        1,
+        6,
+        26
+      ],
+      "overlaps": 4,
+      "solutions_by_rank": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 7,
+      "cases_by_rank": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        1,
+        5,
+        27
+      ],
+      "overlaps": 4,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 8,
+      "cases_by_rank": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 2,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 9,
+      "cases_by_rank": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        1,
+        5
+      ],
+      "overlaps": 4,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 10,
+      "cases_by_rank": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "overlaps": 4,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 11,
+      "cases_by_rank": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        2,
+        33
+      ],
+      "overlaps": 4,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 12,
+      "cases_by_rank": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 4,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 13,
+      "cases_by_rank": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "overlaps": 4,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 14,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        7
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 15,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 16,
+      "cases_by_rank": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 2,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 17,
+      "cases_by_rank": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 4,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 18,
+      "cases_by_rank": [
+        1,
+        5,
+        11,
+        15,
+        16
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        9
+      ],
+      "overlaps": 16,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 19,
+      "cases_by_rank": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 4,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 20,
+      "cases_by_rank": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 4,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 21,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 22,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 23,
+      "cases_by_rank": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 4,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 24,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 25,
+      "cases_by_rank": [
+        1,
+        5,
+        11,
+        15,
+        16
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "overlaps": 16,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 26,
+      "cases_by_rank": [
+        1,
+        5,
+        11,
+        15,
+        16
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 16,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 27,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 28,
+      "cases_by_rank": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 4,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 29,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 30,
+      "cases_by_rank": [
+        1,
+        6,
+        16,
+        26,
+        31
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 31,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 31,
+      "cases_by_rank": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 4,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 32,
+      "cases_by_rank": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 4,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 33,
+      "cases_by_rank": [
+        1,
+        5,
+        11,
+        15,
+        16
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 16,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 34,
+      "cases_by_rank": [
+        1,
+        5,
+        11,
+        15,
+        16
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 16,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 35,
+      "cases_by_rank": [
+        1,
+        6,
+        16,
+        26,
+        31
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "overlaps": 31,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 36,
+      "cases_by_rank": [
+        1,
+        5,
+        11,
+        15,
+        16
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 16,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 37,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 38,
+      "cases_by_rank": [
+        1,
+        5,
+        11,
+        15,
+        16
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 16,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 39,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 40,
+      "cases_by_rank": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 4,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 41,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 42,
+      "cases_by_rank": [
+        1,
+        7,
+        22,
+        42,
+        57
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 57,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 43,
+      "cases_by_rank": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 4,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 44,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 45,
+      "cases_by_rank": [
+        1,
+        6,
+        16,
+        26,
+        31
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 31,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 46,
+      "cases_by_rank": [
+        1,
+        6,
+        16,
+        26,
+        31
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 31,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 47,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 48,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 49,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 50,
+      "cases_by_rank": [
+        1,
+        6,
+        16,
+        26,
+        31
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 31,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 51,
+      "cases_by_rank": [
+        1,
+        6,
+        16,
+        26,
+        31
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 31,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 52,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 53,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 54,
+      "cases_by_rank": [
+        1,
+        7,
+        22,
+        42,
+        57
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 57,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 55,
+      "cases_by_rank": [
+        1,
+        6,
+        16,
+        26,
+        31
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 31,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 56,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 57,
+      "cases_by_rank": [
+        1,
+        5,
+        11,
+        15,
+        16
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 16,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 58,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 59,
+      "cases_by_rank": [
+        1,
+        5,
+        11,
+        15,
+        16
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 16,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 60,
+      "cases_by_rank": [
+        1,
+        5,
+        11,
+        15,
+        16
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 16,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 61,
+      "cases_by_rank": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 4,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 62,
+      "cases_by_rank": [
+        1,
+        6,
+        16,
+        26,
+        31
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 31,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 63,
+      "cases_by_rank": [
+        1,
+        6,
+        16,
+        26,
+        31
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 31,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 64,
+      "cases_by_rank": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 4,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 65,
+      "cases_by_rank": [
+        1,
+        7,
+        22,
+        42,
+        57
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 57,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 66,
+      "cases_by_rank": [
+        1,
+        7,
+        22,
+        42,
+        57
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 57,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 67,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 68,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 69,
+      "cases_by_rank": [
+        1,
+        5,
+        11,
+        15,
+        16
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 16,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 70,
+      "cases_by_rank": [
+        1,
+        7,
+        22,
+        42,
+        57
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 57,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 71,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 72,
+      "cases_by_rank": [
+        1,
+        6,
+        16,
+        26,
+        31
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 31,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 73,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 74,
+      "cases_by_rank": [
+        1,
+        6,
+        16,
+        26,
+        31
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 31,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 75,
+      "cases_by_rank": [
+        1,
+        7,
+        22,
+        42,
+        57
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 57,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 76,
+      "cases_by_rank": [
+        1,
+        5,
+        11,
+        15,
+        16
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 16,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 77,
+      "cases_by_rank": [
+        1,
+        7,
+        22,
+        42,
+        57
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 57,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 78,
+      "cases_by_rank": [
+        1,
+        10,
+        46,
+        130,
+        256
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 256,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 79,
+      "cases_by_rank": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 4,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 80,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 81,
+      "cases_by_rank": [
+        1,
+        7,
+        22,
+        42,
+        57
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 57,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 82,
+      "cases_by_rank": [
+        1,
+        6,
+        16,
+        26,
+        31
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 31,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 83,
+      "cases_by_rank": [
+        1,
+        7,
+        22,
+        42,
+        57
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 57,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 84,
+      "cases_by_rank": [
+        1,
+        6,
+        16,
+        26,
+        31
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 31,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 85,
+      "cases_by_rank": [
+        1,
+        5,
+        11,
+        15,
+        16
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 16,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 86,
+      "cases_by_rank": [
+        1,
+        6,
+        16,
+        26,
+        31
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 31,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 87,
+      "cases_by_rank": [
+        1,
+        5,
+        11,
+        15,
+        16
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 16,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 88,
+      "cases_by_rank": [
+        1,
+        5,
+        11,
+        15,
+        16
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 16,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 89,
+      "cases_by_rank": [
+        1,
+        5,
+        11,
+        15,
+        16
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 16,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 90,
+      "cases_by_rank": [
+        1,
+        11,
+        56,
+        176,
+        386
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 386,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 91,
+      "cases_by_rank": [
+        1,
+        7,
+        22,
+        42,
+        57
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 57,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 92,
+      "cases_by_rank": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 4,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 93,
+      "cases_by_rank": [
+        1,
+        5,
+        11,
+        15,
+        16
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 16,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 94,
+      "cases_by_rank": [
+        1,
+        5,
+        11,
+        15,
+        16
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 16,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 95,
+      "cases_by_rank": [
+        1,
+        6,
+        16,
+        26,
+        31
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 31,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 96,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 97,
+      "cases_by_rank": [
+        1,
+        6,
+        16,
+        26,
+        31
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 31,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 98,
+      "cases_by_rank": [
+        1,
+        7,
+        22,
+        42,
+        57
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 57,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 99,
+      "cases_by_rank": [
+        1,
+        8,
+        29,
+        64,
+        99
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 99,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 100,
+      "cases_by_rank": [
+        1,
+        7,
+        22,
+        42,
+        57
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 57,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 101,
+      "cases_by_rank": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 4,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 102,
+      "cases_by_rank": [
+        1,
+        10,
+        46,
+        130,
+        256
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 256,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 103,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 104,
+      "cases_by_rank": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 4,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 105,
+      "cases_by_rank": [
+        1,
+        11,
+        56,
+        176,
+        386
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 386,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 106,
+      "cases_by_rank": [
+        1,
+        5,
+        11,
+        15,
+        16
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 16,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 107,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 108,
+      "cases_by_rank": [
+        1,
+        7,
+        22,
+        42,
+        57
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 57,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 109,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 110,
+      "cases_by_rank": [
+        1,
+        7,
+        22,
+        42,
+        57
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 57,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 111,
+      "cases_by_rank": [
+        1,
+        7,
+        22,
+        42,
+        57
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 57,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 112,
+      "cases_by_rank": [
+        1,
+        6,
+        16,
+        26,
+        31
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 31,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 113,
+      "cases_by_rank": [
+        1,
+        6,
+        16,
+        26,
+        31
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 31,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 114,
+      "cases_by_rank": [
+        1,
+        9,
+        37,
+        93,
+        163
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 163,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 115,
+      "cases_by_rank": [
+        1,
+        7,
+        22,
+        42,
+        57
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 57,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 116,
+      "cases_by_rank": [
+        1,
+        4,
+        7,
+        8,
+        8
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 8,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 117,
+      "cases_by_rank": [
+        1,
+        6,
+        16,
+        26,
+        31
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 31,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 118,
+      "cases_by_rank": [
+        1,
+        8,
+        29,
+        64,
+        99
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 99,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 119,
+      "cases_by_rank": [
+        1,
+        6,
+        16,
+        26,
+        31
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 31,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 120,
+      "cases_by_rank": [
+        1,
+        7,
+        22,
+        42,
+        57
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 57,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 121,
+      "cases_by_rank": [
+        1,
+        5,
+        11,
+        15,
+        16
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 16,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 122,
+      "cases_by_rank": [
+        1,
+        7,
+        22,
+        42,
+        57
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 57,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 123,
+      "cases_by_rank": [
+        1,
+        7,
+        22,
+        42,
+        57
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 57,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 124,
+      "cases_by_rank": [
+        1,
+        5,
+        11,
+        15,
+        16
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 16,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 125,
+      "cases_by_rank": [
+        1,
+        7,
+        22,
+        42,
+        57
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 57,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 126,
+      "cases_by_rank": [
+        1,
+        11,
+        56,
+        176,
+        386
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 386,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 127,
+      "cases_by_rank": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 4,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 128,
+      "cases_by_rank": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "odd_tuples_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "overlaps": 4,
+      "solutions_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "rank_range": [
+    0,
+    4
+  ],
+  "search_stats": {
+    "divisor_congruences_tested": 237940,
+    "factored_divisors_tested": 41766888,
+    "largest_unfiltered_atom": 3801087,
+    "maximum_upper_bound_with_2_unknowns": 263105,
+    "maximum_upper_bound_with_3_unknowns": 710,
+    "maximum_upper_bound_with_4_unknowns": 13,
+    "odd_trials_with_2_unknowns": 1475313,
+    "odd_trials_with_3_unknowns": 33311,
+    "odd_trials_with_4_unknowns": 11296
+  },
+  "seed_overlap_partitions": 4463,
+  "solutions": [
+    {
+      "N": 6,
+      "T": 1,
+      "a": 1,
+      "factorization": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "residual_bases": [],
+      "residual_rank": 0
+    },
+    {
+      "N": 60,
+      "T": 3,
+      "a": 2,
+      "factorization": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "residual_bases": [
+        3
+      ],
+      "residual_rank": 1
+    },
+    {
+      "N": 90,
+      "T": 15,
+      "a": 1,
+      "factorization": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "residual_bases": [
+        3,
+        5
+      ],
+      "residual_rank": 2
+    },
+    {
+      "N": 87360,
+      "T": 21,
+      "a": 6,
+      "factorization": [
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "residual_bases": [
+        3,
+        7
+      ],
+      "residual_rank": 2
+    }
+  ],
+  "solutions_by_rank": [
+    1,
+    1,
+    2,
+    0,
+    0
+  ]
+}

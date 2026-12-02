@@ -1,0 +1,19 @@
+{
+  "binary_exponent_threshold": 24,
+  "D3_only_top4_costs": [
+    9,
+    8,
+    7,
+    7
+  ],
+  "D3_only_upper_a": 63,
+  "all_three_cuts_max_cost": 22,
+  "attaining_tuple_in_relaxation": [
+    3,
+    7,
+    1279,
+    3583
+  ],
+  "admissible_qrs_triples": 637126,
+  "all_three_cuts_upper_a": 45
+}

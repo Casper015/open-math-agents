@@ -28,3 +28,5 @@ If \(|R|=4\) and \(a\ge24\), the largest residual prime is therefore below 4096.
 For each \(1\le a\le53\) enumerate the residual rank and the subset of the seed primes it contains, using the exact decreasing bound on the least remaining component from [ResidualThree.md](ResidualThree.md). There are 1,719 rank and overlap assignments and 157 integral tuples before the prime-power checks. Direct substitution in the original product retains precisely the four solutions in the statement.
 
 Run `python3 verify_residual_four.py` in the directory containing both verification scripts. It uses only the Python standard library and exact fractions and integers. The calculation requires no external data.
+
+A further integer check retains all three reciprocal bounds simultaneously for four sorted primes. Maximizing the sum of the four successor valuations over those tuples gives 22, hence the sharper bound \(a\le45\). The independent enumeration above already covered the larger range through 53. The supplementary computation is saved in the research branch under `explorations/1052/residual-four/from_mass_cutoffs.py`.

@@ -162,6 +162,7 @@ def branch(src, branch, ns, N):
     cs=cs.replace("Bool.or_eq_true.mp", "Bool.or_eq_true_iff.mp").replace(
         "Bool.or_eq_true.mpr", "Bool.or_eq_true_iff.mpr").replace(
         "have low := of_decide_eq_true", "have low : row.1 ≤ j := of_decide_eq_true").replace(
+        "(of_decide_eq_true large).trans", "Nat.le_trans (of_decide_eq_true large)").replace(
         "have checked := List.all_eq_true.mp h row hr",
         f"have checked : (decide ({N+1} ≤ row.1*p) || row.2.all (fun j => decide ({N+1} ≤ j*p) || lookup valueTree (j*p))) = true :=\n    List.all_eq_true.mp h row hr")
     closure_proof=emit("ClosureSound",[tc,bc],cs,(SHARED,))

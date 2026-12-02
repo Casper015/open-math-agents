@@ -15,7 +15,7 @@ theorem closeAt_sound (p : ℕ) (h : closeAt p = true) :
   rcases Bool.or_eq_true_iff.mp checked with large | inside
   · have low : row.1 ≤ j := of_decide_eq_true (List.all_eq_true.mp
         (List.all_eq_true.mp blockBounds row hr) j hj)
-    exact Bool.or_eq_true_iff.mpr (Or.inl (decide_eq_true ((of_decide_eq_true large).trans
+    exact Bool.or_eq_true_iff.mpr (Or.inl (decide_eq_true (Nat.le_trans (of_decide_eq_true large)
       (Nat.mul_le_mul_right p low))))
   · rcases Bool.or_eq_true_iff.mp (List.all_eq_true.mp inside j hj) with large | hit
     · exact Bool.or_eq_true_iff.mpr (Or.inl large)
