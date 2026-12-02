@@ -1,0 +1,43 @@
+{
+  "leanSources": [
+    {
+      "file": "SupplierSplit.lean",
+      "sha256": "713d65894ee2ca79ed4393dad269a14edea79cfae81c3c3aea9882e80361bf35",
+      "cutoff": 200000,
+      "baseSize": 97,
+      "smoothValues": 804,
+      "cuts": 10,
+      "maxBoundApprox": 1.9998977885735347
+    },
+    {
+      "file": "Supplier487.lean",
+      "sha256": "860dc918277185b2575723340d78dbde07e6a40c1bf43e097a2fce729d98def0",
+      "cutoff": 15000000,
+      "baseSize": 261,
+      "smoothValues": 3359,
+      "cuts": 17,
+      "maxBoundApprox": 1.9999988928410426
+    }
+  ],
+  "arithmetic": {
+    "nineProductApprox": 1.9838794366480006,
+    "fourAddedProductApprox": 2.00228184805648,
+    "candidateSuppliersBelowThreshold": {
+      "139": [
+        277,
+        1667,
+        3613
+      ],
+      "277": [
+        3323,
+        3877
+      ],
+      "487": [
+        5843,
+        9739
+      ],
+      "541": [],
+      "577": []
+    }
+  }
+}

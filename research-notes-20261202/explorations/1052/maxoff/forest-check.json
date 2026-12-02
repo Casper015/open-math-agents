@@ -1,0 +1,66 @@
+[
+  {
+    "N": 6,
+    "offseed": []
+  },
+  {
+    "N": 60,
+    "a": 2,
+    "M": 3,
+    "s": 0,
+    "L": 2,
+    "leaves": [
+      3
+    ],
+    "cost_actual": 2,
+    "cost_base": 2,
+    "sum_simple_chain_costs": 2,
+    "capacity": 6
+  },
+  {
+    "N": 90,
+    "a": 1,
+    "M": 5,
+    "s": 1,
+    "L": 3,
+    "leaves": [
+      5
+    ],
+    "cost_actual": 1,
+    "cost_base": 1,
+    "sum_simple_chain_costs": 1,
+    "capacity": 27
+  },
+  {
+    "N": 87360,
+    "a": 6,
+    "M": 7,
+    "s": 0,
+    "L": 3,
+    "leaves": [
+      3,
+      7
+    ],
+    "cost_actual": 5,
+    "cost_base": 5,
+    "sum_simple_chain_costs": 6,
+    "capacity": 12
+  },
+  {
+    "N": 146361946186458562560000,
+    "a": 18,
+    "M": 313,
+    "s": 1,
+    "L": 9,
+    "leaves": [
+      3,
+      7,
+      19,
+      79
+    ],
+    "cost_actual": 15,
+    "cost_base": 15,
+    "sum_simple_chain_costs": 18,
+    "capacity": 459
+  }
+]

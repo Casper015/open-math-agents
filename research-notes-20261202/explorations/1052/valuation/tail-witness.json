@@ -1,0 +1,21 @@
+{
+  "a": 32,
+  "seed": [
+    641,
+    6700417
+  ],
+  "all_seed_orders": 64,
+  "rough_source_base": 3,
+  "rough_source_exponent": 4194304,
+  "min_odd_factor_of_rough_successor": 8388609,
+  "largest_other_base": 6700417,
+  "number_of_odd_components": 23,
+  "fixed_odd_demand_bits": 136,
+  "binary_cost": 33,
+  "lower_bound_for_sigma_star_over_n": "12570527086537852348875/5367380634711992106041",
+  "exact_seed_valuations": {
+    "641": 1,
+    "6700417": 1
+  },
+  "all_upper_tail_inequalities": true
+}

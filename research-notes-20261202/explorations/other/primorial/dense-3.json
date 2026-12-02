@@ -1,0 +1,9 @@
+{
+  "holes": 3,
+  "largest_prime_cutoff": 101,
+  "supports": 14950,
+  "nonsquarefree_candidates_after_size_and_support": 7142249,
+  "passed_first_four_digits": 720231,
+  "counterexamples": 0,
+  "max_digits_of_support_search_cap": 37
+}

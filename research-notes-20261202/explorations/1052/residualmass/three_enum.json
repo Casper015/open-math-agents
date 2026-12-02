@@ -1,0 +1,90 @@
+{
+  "max_a": 35,
+  "max_rank": 3,
+  "solutions": [
+    {
+      "N": 6,
+      "a": 1,
+      "T": 1,
+      "rank": 0,
+      "residual_bases": [],
+      "prime_powers": [
+        2,
+        3
+      ]
+    },
+    {
+      "N": 60,
+      "a": 2,
+      "T": 3,
+      "rank": 1,
+      "residual_bases": [
+        3
+      ],
+      "prime_powers": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "N": 90,
+      "a": 1,
+      "T": 15,
+      "rank": 2,
+      "residual_bases": [
+        3,
+        5
+      ],
+      "prime_powers": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "N": 87360,
+      "a": 6,
+      "T": 21,
+      "rank": 2,
+      "residual_bases": [
+        3,
+        7
+      ],
+      "prime_powers": [
+        3,
+        5,
+        7,
+        13,
+        64
+      ]
+    }
+  ],
+  "solutions_by_rank": [
+    1,
+    1,
+    2,
+    0
+  ],
+  "partitions_by_rank": [
+    35,
+    122,
+    208,
+    255
+  ],
+  "odd_tuples_before_prime_power_tests_by_rank": [
+    1,
+    3,
+    8,
+    20
+  ],
+  "checks": {
+    "largest_integral_atom": 215,
+    "max_smallest_bound_at_2": 473,
+    "max_smallest_bound_at_3": 9,
+    "odd_trials_at_2": 1608,
+    "odd_trials_at_3": 374,
+    "positive_divisor_trials": 294698,
+    "seed_partitions": 255
+  }
+}

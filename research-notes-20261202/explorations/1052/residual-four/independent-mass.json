@@ -1,0 +1,49 @@
+[
+  {
+    "L": 1000,
+    "R": 1200,
+    "a": 24,
+    "distinguished": 2,
+    "candidates": 15,
+    "cases": 62,
+    "raw_selections": 2356,
+    "largest_endpoint": "15843913140973744827/7928524823177600000",
+    "bases": [
+      3,
+      7
+    ],
+    "binary_exponent_valuation": 1,
+    "head": [
+      3,
+      5,
+      7,
+      13,
+      293
+    ],
+    "head_mass": "37632/19045"
+  },
+  {
+    "L": 3500,
+    "R": 4096,
+    "a": 24,
+    "distinguished": 3,
+    "candidates": 4172,
+    "cases": 17996,
+    "raw_selections": 80533832,
+    "largest_endpoint": "11196505601272658510784/5610455535807255859375",
+    "bases": [
+      3,
+      7,
+      127
+    ],
+    "binary_exponent_valuation": 1,
+    "head": [
+      3,
+      5,
+      7,
+      13,
+      127
+    ],
+    "head_mass": "16384/8255"
+  }
+]

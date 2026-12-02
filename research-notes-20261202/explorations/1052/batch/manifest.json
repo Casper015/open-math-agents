@@ -1,0 +1,10 @@
+{
+  "NestedCut.lean": "4a1237d35a20f139dc037d646d40b51d5967bb138df5cdc89ae1cfcf0f6d8c40",
+  "TwoSidedCut.lean": "359440772b47096d460d6b366a9305038147bc373724c94d1e3cc3d76a0ed064",
+  "FinitePrimeTests.lean": "ad5d86ae5a14cc451696657a0b8866730cb0902e017d49013209be7be1fdb0f1",
+  "ResidueCut.lean": "1e008e1c426f92bf539f9d78991c36ed8a0439f347dafab87aa8b5f24738cb4f",
+  "Descent.lean": "41c59e12117c0de13bfd02c01f2a85747aada1b1c5dfda32f2f0745971579dae",
+  "RepeatedFive.lean": "5c8b26148832a07a802ff317b59f95c6bddeaeeb917720b800669111253e2aad",
+  "SeedCutoff.lean": "e9f0fb2404218320e15dfa271fc1baf619bd6600ea46435532aaa77e057a8889",
+  "SupplierSplit.lean": "713d65894ee2ca79ed4393dad269a14edea79cfae81c3c3aea9882e80361bf35"
+}

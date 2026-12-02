@@ -1,0 +1,1690 @@
+{
+  "SupplierChunks.Shared.Telescope": {
+    "path": "SupplierChunks/Shared/Telescope.lean",
+    "imports": [
+      "Mathlib"
+    ],
+    "sha256": "1f40d82b983cfbcd57894a2a74637f99cbc319301b1ba236aff0e3dbe9a63d67"
+  },
+  "SupplierChunks.Shared.SmoothTail": {
+    "path": "SupplierChunks/Shared/SmoothTail.lean",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1",
+      "SupplierChunks.Shared.Telescope"
+    ],
+    "sha256": "c078d60d1edba3cd36c3f0492194a42557891e6b4942c3aae8be5fdeffcbedf9"
+  },
+  "SupplierChunks.Shared.Balance": {
+    "path": "SupplierChunks/Shared/Balance.lean",
+    "imports": [
+      "Mathlib"
+    ],
+    "sha256": "2acc3a4f033674643925bb3849bfc3c03ba0a83a37ec42a9b89bfb3497ffaf01"
+  },
+  "SupplierChunks.Shared.UpperTail": {
+    "path": "SupplierChunks/Shared/UpperTail.lean",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1",
+      "SupplierChunks.Shared.SmoothTail"
+    ],
+    "sha256": "1f40812098ff893ef8dd1ad739deb82c22dc812dfbfa599234ec02d2e29177f1"
+  },
+  "SupplierChunks.Shared.Cover": {
+    "path": "SupplierChunks/Shared/Cover.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.ByContra"
+    ],
+    "sha256": "e3b1f28a9bb174a51711f4cb760ad120534a4e5d06746f9365d27f324034c20a"
+  },
+  "SupplierChunks.Shared.Lookup": {
+    "path": "SupplierChunks/Shared/Lookup.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "5d1b805c2cbe82af800f311fba19b837bc6c83f1a6eccc4839057141de930cc9"
+  },
+  "SupplierChunks.Shared.Types": {
+    "path": "SupplierChunks/Shared/Types.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.Data.Finset.Basic"
+    ],
+    "sha256": "898c6073654f6992b7724d56fa38cd4b4bf8f27e9e9e131e019ad07896a47e14"
+  },
+  "SupplierChunks.Shared.PrimeRows": {
+    "path": "SupplierChunks/Shared/PrimeRows.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Prime.Basic"
+    ],
+    "sha256": "6b4c45bcb9b90caf734e81d6a65939f1072685538105c51df01e5004428e215b"
+  },
+  "SupplierChunks.Small.Universe": {
+    "path": "SupplierChunks/Small/Universe.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "0479e5ce391c09f9f79f0245f812b235e79910a4876e32d45e3632ceed531232"
+  },
+  "SupplierChunks.Small.CutSpec": {
+    "path": "SupplierChunks/Small/CutSpec.lean",
+    "imports": [
+      "SupplierChunks.Shared.Types",
+      "SupplierChunks.Small.Universe",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic"
+    ],
+    "sha256": "7bba6aaa8fb8cb56f1a19623ac57662e2bc046d08bd366d21b54aabb0f4b0616"
+  },
+  "SupplierChunks.Small.Values00": {
+    "path": "SupplierChunks/Small/Values00.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "98483ee0e28cddfe7a47e1288ba59b52a65f2c5cb4eb23795021dc0aca4e3701"
+  },
+  "SupplierChunks.Small.PrimeRows00": {
+    "path": "SupplierChunks/Small/PrimeRows00.lean",
+    "imports": [
+      "SupplierChunks.Small.Values00",
+      "SupplierChunks.Small.Universe",
+      "SupplierChunks.Shared.PrimeRows"
+    ],
+    "sha256": "0f6a8a876334c3fddc149a0b8dccf2660dde1e0491a752d2abec7a4ecf35e08f"
+  },
+  "SupplierChunks.Small.Values01": {
+    "path": "SupplierChunks/Small/Values01.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "7f136aaac164740b80b6fbf5a193ad56bee7eeae3badf415b3e9008aab499f79"
+  },
+  "SupplierChunks.Small.PrimeRows01": {
+    "path": "SupplierChunks/Small/PrimeRows01.lean",
+    "imports": [
+      "SupplierChunks.Small.Values01",
+      "SupplierChunks.Small.Universe",
+      "SupplierChunks.Shared.PrimeRows"
+    ],
+    "sha256": "d7f525386ec5c8528e1a6c0872e6d6adbd881b0a97b0b7db4392034053d6d86d"
+  },
+  "SupplierChunks.Small.Values02": {
+    "path": "SupplierChunks/Small/Values02.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "a70d8ac5bebad70a331b7edf24c04f97340931f31fa30fd4727299a2b9441ec1"
+  },
+  "SupplierChunks.Small.PrimeRows02": {
+    "path": "SupplierChunks/Small/PrimeRows02.lean",
+    "imports": [
+      "SupplierChunks.Small.Values02",
+      "SupplierChunks.Small.Universe",
+      "SupplierChunks.Shared.PrimeRows"
+    ],
+    "sha256": "8d8a0615f9c9717b8c587612d7b7b59e1db5feb3170799a6edbcb9a50a341614"
+  },
+  "SupplierChunks.Small.Values03": {
+    "path": "SupplierChunks/Small/Values03.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "80f12adb9d20b81f175964e5c8d83f538f7738f2b85ae8413cdd9f2585bfbde7"
+  },
+  "SupplierChunks.Small.PrimeRows03": {
+    "path": "SupplierChunks/Small/PrimeRows03.lean",
+    "imports": [
+      "SupplierChunks.Small.Values03",
+      "SupplierChunks.Small.Universe",
+      "SupplierChunks.Shared.PrimeRows"
+    ],
+    "sha256": "5ac69c08cbf9f0702402414a35cd21cb518aa5b2c8e012c0cf3f345b456050ba"
+  },
+  "SupplierChunks.Small.Values04": {
+    "path": "SupplierChunks/Small/Values04.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "b4da7c3d9319fa92d4a3b7aee4a9c3ec59a82922abc2b00c991798404cd91751"
+  },
+  "SupplierChunks.Small.PrimeRows04": {
+    "path": "SupplierChunks/Small/PrimeRows04.lean",
+    "imports": [
+      "SupplierChunks.Small.Values04",
+      "SupplierChunks.Small.Universe",
+      "SupplierChunks.Shared.PrimeRows"
+    ],
+    "sha256": "a23783f19a46cd7e123509f0b3533765caac7158e5d4380c779057966d2df9bb"
+  },
+  "SupplierChunks.Small.Table": {
+    "path": "SupplierChunks/Small/Table.lean",
+    "imports": [
+      "SupplierChunks.Small.Values00",
+      "SupplierChunks.Small.Values01",
+      "SupplierChunks.Small.Values02",
+      "SupplierChunks.Small.Values03",
+      "SupplierChunks.Small.Values04",
+      "SupplierChunks.Shared.Lookup"
+    ],
+    "sha256": "61096b59be2c276114f017fbce8f599cb912107d6018758d0f5ae7931a2e52d8"
+  },
+  "SupplierChunks.Small.TreeEquality": {
+    "path": "SupplierChunks/Small/TreeEquality.lean",
+    "imports": [
+      "SupplierChunks.Small.Table"
+    ],
+    "sha256": "5861cdb2b730f88e315689a18baa7ea90f895f450d1e91599d3049a83ec7a99c"
+  },
+  "SupplierChunks.Small.BlockBounds": {
+    "path": "SupplierChunks/Small/BlockBounds.lean",
+    "imports": [
+      "SupplierChunks.Small.Table"
+    ],
+    "sha256": "1f8fc5609ae0d029733e9df7ee3c9cd9929166fa7c33f9068db11c9d87b026f8"
+  },
+  "SupplierChunks.Small.ClosureSound": {
+    "path": "SupplierChunks/Small/ClosureSound.lean",
+    "imports": [
+      "SupplierChunks.Small.TreeEquality",
+      "SupplierChunks.Small.BlockBounds"
+    ],
+    "sha256": "7487905af43a154c1525bb0bc8b1e01ac93153eaf588026c892a90c613a759f2"
+  },
+  "SupplierChunks.Small.Bases": {
+    "path": "SupplierChunks/Small/Bases.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "117bf97bc6f67b181ee3ae7b3873c8e3cd22b72f2ea543de4a6baf34245b41d5"
+  },
+  "SupplierChunks.Small.Closure00": {
+    "path": "SupplierChunks/Small/Closure00.lean",
+    "imports": [
+      "SupplierChunks.Small.Bases",
+      "SupplierChunks.Small.Table"
+    ],
+    "sha256": "2bc70f6ccb5520d3791d55cacc82b7f520a80efd7bd2a2a22492c6cd6e420c13"
+  },
+  "SupplierChunks.Small.Closure01": {
+    "path": "SupplierChunks/Small/Closure01.lean",
+    "imports": [
+      "SupplierChunks.Small.Bases",
+      "SupplierChunks.Small.Table"
+    ],
+    "sha256": "f71947982986804ccc6c71273a13e894041181ed4a4622419557da28489021ba"
+  },
+  "SupplierChunks.Small.Closure02": {
+    "path": "SupplierChunks/Small/Closure02.lean",
+    "imports": [
+      "SupplierChunks.Small.Bases",
+      "SupplierChunks.Small.Table"
+    ],
+    "sha256": "f3448e9d53c55b3f9d5429b9f04c2e6f788dea723c760a6ea2fe63f32fffb497"
+  },
+  "SupplierChunks.Small.Closure03": {
+    "path": "SupplierChunks/Small/Closure03.lean",
+    "imports": [
+      "SupplierChunks.Small.Bases",
+      "SupplierChunks.Small.Table"
+    ],
+    "sha256": "9f56ce533637a51c193bb5feb81f3a050a8a69ca47be7e1d778ae56f0178c553"
+  },
+  "SupplierChunks.Small.Closure04": {
+    "path": "SupplierChunks/Small/Closure04.lean",
+    "imports": [
+      "SupplierChunks.Small.Bases",
+      "SupplierChunks.Small.Table"
+    ],
+    "sha256": "32a8fd6011da034af7b1a7dfafed568d54a1a7b2b4b784ac6e52410d28bd9a99"
+  },
+  "SupplierChunks.Small.Closure05": {
+    "path": "SupplierChunks/Small/Closure05.lean",
+    "imports": [
+      "SupplierChunks.Small.Bases",
+      "SupplierChunks.Small.Table"
+    ],
+    "sha256": "97745a2eeb4eeae138f89bd45ed0d877acfcac5ea81576d4c7dd82568461bfce"
+  },
+  "SupplierChunks.Small.Closure06": {
+    "path": "SupplierChunks/Small/Closure06.lean",
+    "imports": [
+      "SupplierChunks.Small.Bases",
+      "SupplierChunks.Small.Table"
+    ],
+    "sha256": "fc0855408b45796c90af916972da751da7e3226e7052d0069dad7dbb7859444b"
+  },
+  "SupplierChunks.Small.Closure07": {
+    "path": "SupplierChunks/Small/Closure07.lean",
+    "imports": [
+      "SupplierChunks.Small.Bases",
+      "SupplierChunks.Small.Table"
+    ],
+    "sha256": "e8191bbc41c123d6bc6692b29c26d7c565874f7214d2983bf29bebca53251b30"
+  },
+  "SupplierChunks.Small.Closure08": {
+    "path": "SupplierChunks/Small/Closure08.lean",
+    "imports": [
+      "SupplierChunks.Small.Bases",
+      "SupplierChunks.Small.Table"
+    ],
+    "sha256": "860149da3b6223c2b13163ee6121f2eadd7a9a884b3f5f5459c72507bd1070a1"
+  },
+  "SupplierChunks.Small.Closure09": {
+    "path": "SupplierChunks/Small/Closure09.lean",
+    "imports": [
+      "SupplierChunks.Small.Bases",
+      "SupplierChunks.Small.Table"
+    ],
+    "sha256": "ac28f443481d5ce2ea2ae6e9f18a9ae9e9a666b1f1c9a57b98ee45eef020301a"
+  },
+  "SupplierChunks.Small.Closure10": {
+    "path": "SupplierChunks/Small/Closure10.lean",
+    "imports": [
+      "SupplierChunks.Small.Bases",
+      "SupplierChunks.Small.Table"
+    ],
+    "sha256": "3102d319909ee8ea3d436f2d8d1740ce5c296411bb18e4bedaa7decb8b5c647e"
+  },
+  "SupplierChunks.Small.Closure11": {
+    "path": "SupplierChunks/Small/Closure11.lean",
+    "imports": [
+      "SupplierChunks.Small.Bases",
+      "SupplierChunks.Small.Table"
+    ],
+    "sha256": "4a7f74ac3afaa253260c7bb42d3fe92b9947a90e51925f1c81a11c50888e69ac"
+  },
+  "SupplierChunks.Small.Closure12": {
+    "path": "SupplierChunks/Small/Closure12.lean",
+    "imports": [
+      "SupplierChunks.Small.Bases",
+      "SupplierChunks.Small.Table"
+    ],
+    "sha256": "18e7fb9d0392966d763dcfa04c4a87df0fe8103cfdc5c819464ce1a0ac327c18"
+  },
+  "SupplierChunks.Small.Closure13": {
+    "path": "SupplierChunks/Small/Closure13.lean",
+    "imports": [
+      "SupplierChunks.Small.Bases",
+      "SupplierChunks.Small.Table"
+    ],
+    "sha256": "c7ea0839890ebecdedc8a1c27aba1695f11c8cbf110cdf655ac87ae02d850b63"
+  },
+  "SupplierChunks.Small.Closure14": {
+    "path": "SupplierChunks/Small/Closure14.lean",
+    "imports": [
+      "SupplierChunks.Small.Bases",
+      "SupplierChunks.Small.Table"
+    ],
+    "sha256": "65dfd707b04c1c369714285b78a5779828c2cce43ec46faab87bef0d8b1ff241"
+  },
+  "SupplierChunks.Small.Closure15": {
+    "path": "SupplierChunks/Small/Closure15.lean",
+    "imports": [
+      "SupplierChunks.Small.Bases",
+      "SupplierChunks.Small.Table"
+    ],
+    "sha256": "19eda93099ca4167d75a5aa1cc2f9ba0c2935944bdd490d5bbd8f1d77eb27843"
+  },
+  "SupplierChunks.Small.SmoothCover": {
+    "path": "SupplierChunks/Small/SmoothCover.lean",
+    "imports": [
+      "SupplierChunks.Small.ClosureSound",
+      "SupplierChunks.Shared.Cover",
+      "SupplierChunks.Small.Closure00",
+      "SupplierChunks.Small.Closure01",
+      "SupplierChunks.Small.Closure02",
+      "SupplierChunks.Small.Closure03",
+      "SupplierChunks.Small.Closure04",
+      "SupplierChunks.Small.Closure05",
+      "SupplierChunks.Small.Closure06",
+      "SupplierChunks.Small.Closure07",
+      "SupplierChunks.Small.Closure08",
+      "SupplierChunks.Small.Closure09",
+      "SupplierChunks.Small.Closure10",
+      "SupplierChunks.Small.Closure11",
+      "SupplierChunks.Small.Closure12",
+      "SupplierChunks.Small.Closure13",
+      "SupplierChunks.Small.Closure14",
+      "SupplierChunks.Small.Closure15"
+    ],
+    "sha256": "3e19ad911596defe1467857a3a4d726656a9532949ae7552c4d68f8914f7b083"
+  },
+  "SupplierChunks.Small.AllPrimeRows": {
+    "path": "SupplierChunks/Small/AllPrimeRows.lean",
+    "imports": [
+      "SupplierChunks.Small.PrimeRows00",
+      "SupplierChunks.Small.PrimeRows01",
+      "SupplierChunks.Small.PrimeRows02",
+      "SupplierChunks.Small.PrimeRows03",
+      "SupplierChunks.Small.PrimeRows04",
+      "SupplierChunks.Small.Table"
+    ],
+    "sha256": "34c69e2afb25fc45469e2465692991fc744d043d2c28a41509f29c50c7a11e46"
+  },
+  "SupplierChunks.Small.AllowedBases": {
+    "path": "SupplierChunks/Small/AllowedBases.lean",
+    "imports": [
+      "SupplierChunks.Small.Universe",
+      "SupplierChunks.Small.Bases"
+    ],
+    "sha256": "ef9989cc4c3b4c4081afd9a38ed84303332b4cf13d3cb30b4ab3470cd0ea7e6c"
+  },
+  "SupplierChunks.Small.Support": {
+    "path": "SupplierChunks/Small/Support.lean",
+    "imports": [
+      "SupplierChunks.Shared.Types",
+      "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R3_H2_R3_H3_R1_H3_R1",
+      "SupplierChunks.Small.SmoothCover",
+      "SupplierChunks.Small.AllPrimeRows",
+      "SupplierChunks.Small.AllowedBases"
+    ],
+    "sha256": "9e970928d8f88631c6945733353585fdc8df5e1998f33cc26727a765aac74fc8"
+  },
+  "SupplierChunks.Small.WitnessPrimes00": {
+    "path": "SupplierChunks/Small/WitnessPrimes00.lean",
+    "imports": [
+      "Mathlib.Tactic.NormNum.Prime",
+      "Mathlib.Data.Nat.Prime.Basic"
+    ],
+    "sha256": "23af6d7dc1370c24fadbd7abe12eee4ef90fea14fb9110aea84900c4c58b65d5"
+  },
+  "SupplierChunks.Small.WitnessPrimes01": {
+    "path": "SupplierChunks/Small/WitnessPrimes01.lean",
+    "imports": [
+      "Mathlib.Tactic.NormNum.Prime",
+      "Mathlib.Data.Nat.Prime.Basic"
+    ],
+    "sha256": "3a7c92a78be1a9161d0dd7ee848d1c8bfc1f44ae943e0e4429e83650af165c1a"
+  },
+  "SupplierChunks.Small.WitnessPrimes02": {
+    "path": "SupplierChunks/Small/WitnessPrimes02.lean",
+    "imports": [
+      "Mathlib.Tactic.NormNum.Prime",
+      "Mathlib.Data.Nat.Prime.Basic"
+    ],
+    "sha256": "9b730dfb99872825532c0ad96413db6a4246eade73ccf01ce347a5dfa6a99b73"
+  },
+  "SupplierChunks.Small.WitnessPrimes03": {
+    "path": "SupplierChunks/Small/WitnessPrimes03.lean",
+    "imports": [
+      "Mathlib.Tactic.NormNum.Prime",
+      "Mathlib.Data.Nat.Prime.Basic"
+    ],
+    "sha256": "2e8a99e530734be3735d3cccf6d5f49ea56986b7e446e83d05f6da80883edef4"
+  },
+  "SupplierChunks.Small.WitnessPrimes04": {
+    "path": "SupplierChunks/Small/WitnessPrimes04.lean",
+    "imports": [
+      "Mathlib.Tactic.NormNum.Prime",
+      "Mathlib.Data.Nat.Prime.Basic"
+    ],
+    "sha256": "09014557400619c69ff831d88bfc3e6ba8d53596a59433e92ecd86f64c5c3411"
+  },
+  "SupplierChunks.Small.WitnessPrimes05": {
+    "path": "SupplierChunks/Small/WitnessPrimes05.lean",
+    "imports": [
+      "Mathlib.Tactic.NormNum.Prime",
+      "Mathlib.Data.Nat.Prime.Basic"
+    ],
+    "sha256": "cfec60ef72371d1f8e6fd797ba9742cdfab2e62d0da776ef95e114f26ea64209"
+  },
+  "SupplierChunks.Small.WitnessPrimes": {
+    "path": "SupplierChunks/Small/WitnessPrimes.lean",
+    "imports": [
+      "SupplierChunks.Small.CutSpec",
+      "SupplierChunks.Small.WitnessPrimes00",
+      "SupplierChunks.Small.WitnessPrimes01",
+      "SupplierChunks.Small.WitnessPrimes02",
+      "SupplierChunks.Small.WitnessPrimes03",
+      "SupplierChunks.Small.WitnessPrimes04",
+      "SupplierChunks.Small.WitnessPrimes05"
+    ],
+    "sha256": "f580ac2c820a38092debf5df98d9788e9ac76dd49584e8a4d2a48d2e044a24eb"
+  },
+  "SupplierChunks.Small.Inequality": {
+    "path": "SupplierChunks/Small/Inequality.lean",
+    "imports": [
+      "SupplierChunks.Small.CutSpec",
+      "Mathlib"
+    ],
+    "sha256": "1564c4e0e987947c78e585716bc9ef80f4d020c9958b996f07be7b1d5b27d5fd"
+  },
+  "SupplierChunks.Small.Impossible": {
+    "path": "SupplierChunks/Small/Impossible.lean",
+    "imports": [
+      "SupplierChunks.Small.WitnessPrimes",
+      "SupplierChunks.Small.Inequality",
+      "SupplierChunks.Shared.UpperTail",
+      "SupplierChunks.Shared.Balance"
+    ],
+    "sha256": "86fe70f970f251db924e2aaadb346ac9f71066c74506984944223da888e55e09"
+  },
+  "SupplierChunks.Small.Case01": {
+    "path": "SupplierChunks/Small/Case01.lean",
+    "imports": [
+      "SupplierChunks.Small.CutSpec"
+    ],
+    "sha256": "dd86ffe3c7764a1fde3ce6a8e9c7b1d3b4fb377b2f1ca10ee22cbb2ae2f1a988"
+  },
+  "SupplierChunks.Small.Case02": {
+    "path": "SupplierChunks/Small/Case02.lean",
+    "imports": [
+      "SupplierChunks.Small.CutSpec"
+    ],
+    "sha256": "3c208764d44323b1eb4e6ef14c012e27bf83c45d9e00efc07a2b24b8aa487e90"
+  },
+  "SupplierChunks.Small.Case03": {
+    "path": "SupplierChunks/Small/Case03.lean",
+    "imports": [
+      "SupplierChunks.Small.CutSpec"
+    ],
+    "sha256": "a7ff0767784cc3116c5b7fcd38dfd218b13f1d68f42deffc9170e47a3d33a387"
+  },
+  "SupplierChunks.Small.Case04": {
+    "path": "SupplierChunks/Small/Case04.lean",
+    "imports": [
+      "SupplierChunks.Small.CutSpec"
+    ],
+    "sha256": "269161dae3d168c4715ceb4655e09c5e256044a766f3de4cb7fcf8e2ddf1c0a9"
+  },
+  "SupplierChunks.Small.Case05": {
+    "path": "SupplierChunks/Small/Case05.lean",
+    "imports": [
+      "SupplierChunks.Small.CutSpec"
+    ],
+    "sha256": "1e385058ebe366d47b3404014f2ccb8ac241ca2f8e7d558d1ce96c2ec686784e"
+  },
+  "SupplierChunks.Small.Case06": {
+    "path": "SupplierChunks/Small/Case06.lean",
+    "imports": [
+      "SupplierChunks.Small.CutSpec"
+    ],
+    "sha256": "128922f4123eadd626f5b83b3162492ef89773905f8f0bc004c1803cfb336d13"
+  },
+  "SupplierChunks.Small.Case07": {
+    "path": "SupplierChunks/Small/Case07.lean",
+    "imports": [
+      "SupplierChunks.Small.CutSpec"
+    ],
+    "sha256": "ed323c35610a68aed49ab92d33c5077f4d1c73cab5acf9b0b161c6a5c426b773"
+  },
+  "SupplierChunks.Small.Case08": {
+    "path": "SupplierChunks/Small/Case08.lean",
+    "imports": [
+      "SupplierChunks.Small.CutSpec"
+    ],
+    "sha256": "74d492ccca006b1a14c870679f02993b25777685dfea4d0c1a1b66f6d394a4fe"
+  },
+  "SupplierChunks.Small.Case09": {
+    "path": "SupplierChunks/Small/Case09.lean",
+    "imports": [
+      "SupplierChunks.Small.CutSpec"
+    ],
+    "sha256": "57927d47234aa83b9820c79b655c4e27a65f74a32d430148b7881d2b4b6eea5f"
+  },
+  "SupplierChunks.Small.Case10": {
+    "path": "SupplierChunks/Small/Case10.lean",
+    "imports": [
+      "SupplierChunks.Small.CutSpec"
+    ],
+    "sha256": "4c6df494b07b26a898377421cf3fc6158b7deb2f3a5d09952e3ba219c51c98ab"
+  },
+  "SupplierChunks.Small.Result": {
+    "path": "SupplierChunks/Small/Result.lean",
+    "imports": [
+      "SupplierChunks.Small.Support",
+      "SupplierChunks.Small.Impossible",
+      "SupplierChunks.Small.Case01",
+      "SupplierChunks.Small.Case02",
+      "SupplierChunks.Small.Case03",
+      "SupplierChunks.Small.Case04",
+      "SupplierChunks.Small.Case05",
+      "SupplierChunks.Small.Case06",
+      "SupplierChunks.Small.Case07",
+      "SupplierChunks.Small.Case08",
+      "SupplierChunks.Small.Case09",
+      "SupplierChunks.Small.Case10"
+    ],
+    "sha256": "a0bbe0907351d64d6492cc4a58dae115d9a1a77920c601111156777f40a509d4"
+  },
+  "SupplierChunks.Large.Universe": {
+    "path": "SupplierChunks/Large/Universe.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "7a0b6b45c8e43893904a2f344fb772035aef9d289e5ba260ac03674c22b4156e"
+  },
+  "SupplierChunks.Large.CutSpec": {
+    "path": "SupplierChunks/Large/CutSpec.lean",
+    "imports": [
+      "SupplierChunks.Shared.Types",
+      "SupplierChunks.Large.Universe",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic"
+    ],
+    "sha256": "5489fd6133f862af493c7b955312748ff7c5d3319ffbf56dc0bbd88b1c67ccf2"
+  },
+  "SupplierChunks.Large.Values00": {
+    "path": "SupplierChunks/Large/Values00.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "fe6357685e49e11664b6c4d6fdd6b60846e07ee4fca020473d3c2e2346785532"
+  },
+  "SupplierChunks.Large.PrimeRows00": {
+    "path": "SupplierChunks/Large/PrimeRows00.lean",
+    "imports": [
+      "SupplierChunks.Large.Values00",
+      "SupplierChunks.Large.Universe",
+      "SupplierChunks.Shared.PrimeRows"
+    ],
+    "sha256": "5eaa0c4d2fea5feea7ce839b7522a3921db735280e0d8295de8971fd2779df77"
+  },
+  "SupplierChunks.Large.Values01": {
+    "path": "SupplierChunks/Large/Values01.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "e93036d86322e9e4746dde37499b7b3aca3923b2e3a3156d29a63f712024ad4c"
+  },
+  "SupplierChunks.Large.PrimeRows01": {
+    "path": "SupplierChunks/Large/PrimeRows01.lean",
+    "imports": [
+      "SupplierChunks.Large.Values01",
+      "SupplierChunks.Large.Universe",
+      "SupplierChunks.Shared.PrimeRows"
+    ],
+    "sha256": "2ccd4791ef2466caaaf4446bf28736c495e034664f59b1153d85daadfc84f469"
+  },
+  "SupplierChunks.Large.Values02": {
+    "path": "SupplierChunks/Large/Values02.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "6997d7780938df1ae22f576c754d0e1ebacf7a7eb67e4b850afb9cdd93fc898d"
+  },
+  "SupplierChunks.Large.PrimeRows02": {
+    "path": "SupplierChunks/Large/PrimeRows02.lean",
+    "imports": [
+      "SupplierChunks.Large.Values02",
+      "SupplierChunks.Large.Universe",
+      "SupplierChunks.Shared.PrimeRows"
+    ],
+    "sha256": "24fb7bc2fd43b9284aece075a7091c96e3fdd2b9ac5d3ed5fbe50c4ae395ac59"
+  },
+  "SupplierChunks.Large.Values03": {
+    "path": "SupplierChunks/Large/Values03.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "3137f9b037e61168ac6241d28e4f4ce749a5c9c23ad1cbd7691f720932895404"
+  },
+  "SupplierChunks.Large.PrimeRows03": {
+    "path": "SupplierChunks/Large/PrimeRows03.lean",
+    "imports": [
+      "SupplierChunks.Large.Values03",
+      "SupplierChunks.Large.Universe",
+      "SupplierChunks.Shared.PrimeRows"
+    ],
+    "sha256": "7ac9420b88a30265f30fa1aa8d0098ac340922ca2a10b82050f61dc6f50f4d18"
+  },
+  "SupplierChunks.Large.Values04": {
+    "path": "SupplierChunks/Large/Values04.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "af4df6316796b881d5cbf622c664ca17f2fe6d9084f5608b24ed56c202fac130"
+  },
+  "SupplierChunks.Large.PrimeRows04": {
+    "path": "SupplierChunks/Large/PrimeRows04.lean",
+    "imports": [
+      "SupplierChunks.Large.Values04",
+      "SupplierChunks.Large.Universe",
+      "SupplierChunks.Shared.PrimeRows"
+    ],
+    "sha256": "dfb86f7a65647a0ee60affddc16856763cbe2e701385388a064a30fef1932611"
+  },
+  "SupplierChunks.Large.Values05": {
+    "path": "SupplierChunks/Large/Values05.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "01e6409e6e88c16a46cd1c7c702313334700f72e2b49af2ff917e3b7346f7e65"
+  },
+  "SupplierChunks.Large.PrimeRows05": {
+    "path": "SupplierChunks/Large/PrimeRows05.lean",
+    "imports": [
+      "SupplierChunks.Large.Values05",
+      "SupplierChunks.Large.Universe",
+      "SupplierChunks.Shared.PrimeRows"
+    ],
+    "sha256": "2a2a969056e34dd2813f175a27dce49e35697356f8faa3eb666e537cc2b202a5"
+  },
+  "SupplierChunks.Large.Values06": {
+    "path": "SupplierChunks/Large/Values06.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "c98b8684a339d5004eaed9d3be5a6662275a6e4eefba374309fd525a77ea7850"
+  },
+  "SupplierChunks.Large.PrimeRows06": {
+    "path": "SupplierChunks/Large/PrimeRows06.lean",
+    "imports": [
+      "SupplierChunks.Large.Values06",
+      "SupplierChunks.Large.Universe",
+      "SupplierChunks.Shared.PrimeRows"
+    ],
+    "sha256": "a4a2025d25ac0da5590ab7490b5d99066aaf9abc4ac7dcff15c1769bd00888db"
+  },
+  "SupplierChunks.Large.Values07": {
+    "path": "SupplierChunks/Large/Values07.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "dc8a4821174712027c4a908ace338b86bc709d20409fd1d5a113cbda58e09c84"
+  },
+  "SupplierChunks.Large.PrimeRows07": {
+    "path": "SupplierChunks/Large/PrimeRows07.lean",
+    "imports": [
+      "SupplierChunks.Large.Values07",
+      "SupplierChunks.Large.Universe",
+      "SupplierChunks.Shared.PrimeRows"
+    ],
+    "sha256": "e99746eaece00decb03be69a54b233a2d5a4193d298e48068efe802572fd1864"
+  },
+  "SupplierChunks.Large.Values08": {
+    "path": "SupplierChunks/Large/Values08.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "36cb9d492ecf7e33a63df81923a0a376e61f260981ee1f8075e0091e8e2853f9"
+  },
+  "SupplierChunks.Large.PrimeRows08": {
+    "path": "SupplierChunks/Large/PrimeRows08.lean",
+    "imports": [
+      "SupplierChunks.Large.Values08",
+      "SupplierChunks.Large.Universe",
+      "SupplierChunks.Shared.PrimeRows"
+    ],
+    "sha256": "c2672d1b99b28428a280f2f8374a4c806fb7d04cfab66735321ca32f6698e908"
+  },
+  "SupplierChunks.Large.Values09": {
+    "path": "SupplierChunks/Large/Values09.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "770fcce72490bd3b56e6af92ed3931a22059563e32a04c5d5d7d22c2cfe076f2"
+  },
+  "SupplierChunks.Large.PrimeRows09": {
+    "path": "SupplierChunks/Large/PrimeRows09.lean",
+    "imports": [
+      "SupplierChunks.Large.Values09",
+      "SupplierChunks.Large.Universe",
+      "SupplierChunks.Shared.PrimeRows"
+    ],
+    "sha256": "2cf1e94d98ae8afc2e1439ab416bcf50cb9465752fd3838f2d2d155f56a8daf6"
+  },
+  "SupplierChunks.Large.Values10": {
+    "path": "SupplierChunks/Large/Values10.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "7b8ce42dd3d2a23fadea9dc2a08891dafbf9497886599bd8b6a701c010bca298"
+  },
+  "SupplierChunks.Large.PrimeRows10": {
+    "path": "SupplierChunks/Large/PrimeRows10.lean",
+    "imports": [
+      "SupplierChunks.Large.Values10",
+      "SupplierChunks.Large.Universe",
+      "SupplierChunks.Shared.PrimeRows"
+    ],
+    "sha256": "32cbf7a2e5a8a3d83f0860d2acbfe2839fa27e4940448a3cd2f55728dc41c01a"
+  },
+  "SupplierChunks.Large.Values11": {
+    "path": "SupplierChunks/Large/Values11.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "a43258a4d8b171eecd88dc732b8aa48ca96475c81f6474f5bfca20938220080f"
+  },
+  "SupplierChunks.Large.PrimeRows11": {
+    "path": "SupplierChunks/Large/PrimeRows11.lean",
+    "imports": [
+      "SupplierChunks.Large.Values11",
+      "SupplierChunks.Large.Universe",
+      "SupplierChunks.Shared.PrimeRows"
+    ],
+    "sha256": "128c53c65b9d59e62b7bc9a97a4633db616ff84b0103ba8fcc277b1ea789a0e0"
+  },
+  "SupplierChunks.Large.Values12": {
+    "path": "SupplierChunks/Large/Values12.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "3a1e0d315916b357db8cefdb501f66786e118ebd1dc588c8f42dbe6c03e071d6"
+  },
+  "SupplierChunks.Large.PrimeRows12": {
+    "path": "SupplierChunks/Large/PrimeRows12.lean",
+    "imports": [
+      "SupplierChunks.Large.Values12",
+      "SupplierChunks.Large.Universe",
+      "SupplierChunks.Shared.PrimeRows"
+    ],
+    "sha256": "f98f41d26e30bae0909d35343b01e7336b8611a90ff2c06d87fbb84dded6e20a"
+  },
+  "SupplierChunks.Large.Values13": {
+    "path": "SupplierChunks/Large/Values13.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "4367f96989c92fd5fca88163db045f691f14dcd72748c8da9f54432522a84c85"
+  },
+  "SupplierChunks.Large.PrimeRows13": {
+    "path": "SupplierChunks/Large/PrimeRows13.lean",
+    "imports": [
+      "SupplierChunks.Large.Values13",
+      "SupplierChunks.Large.Universe",
+      "SupplierChunks.Shared.PrimeRows"
+    ],
+    "sha256": "3692921410a765256c447ec86971f6d77f7d5bc05411d49cc8ff092da46cef30"
+  },
+  "SupplierChunks.Large.Values14": {
+    "path": "SupplierChunks/Large/Values14.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "ad3d15929521fec31ac30f0ea662e2b57dc04dec875754e7b4add1c8b935425b"
+  },
+  "SupplierChunks.Large.PrimeRows14": {
+    "path": "SupplierChunks/Large/PrimeRows14.lean",
+    "imports": [
+      "SupplierChunks.Large.Values14",
+      "SupplierChunks.Large.Universe",
+      "SupplierChunks.Shared.PrimeRows"
+    ],
+    "sha256": "e0a5033a31eef22daa59719111795ca4394d68e4e9ae8229d9e641a661137f79"
+  },
+  "SupplierChunks.Large.Values15": {
+    "path": "SupplierChunks/Large/Values15.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "76cc2090e203448a59f92ca6c947a7ef50931cf5bd8443951995e11205be565f"
+  },
+  "SupplierChunks.Large.PrimeRows15": {
+    "path": "SupplierChunks/Large/PrimeRows15.lean",
+    "imports": [
+      "SupplierChunks.Large.Values15",
+      "SupplierChunks.Large.Universe",
+      "SupplierChunks.Shared.PrimeRows"
+    ],
+    "sha256": "e4fca46d452fbafaaad5c4e939c3949bfc98a0c20c1277d90f2bca008e7d4464"
+  },
+  "SupplierChunks.Large.Values16": {
+    "path": "SupplierChunks/Large/Values16.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "3d66afe5e195e4744a7b3008003e8b8859211ebd23224d0ff7d27ea8aeb0740e"
+  },
+  "SupplierChunks.Large.PrimeRows16": {
+    "path": "SupplierChunks/Large/PrimeRows16.lean",
+    "imports": [
+      "SupplierChunks.Large.Values16",
+      "SupplierChunks.Large.Universe",
+      "SupplierChunks.Shared.PrimeRows"
+    ],
+    "sha256": "9e2fffbffabc117bb9cef37da2067e6e192ad6a9dd614b7be469e3dae14145a9"
+  },
+  "SupplierChunks.Large.Values17": {
+    "path": "SupplierChunks/Large/Values17.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "37e2f65e618c1906254320a3d3dc999f85244e3aae4ad6f1fb6201cb9080f163"
+  },
+  "SupplierChunks.Large.PrimeRows17": {
+    "path": "SupplierChunks/Large/PrimeRows17.lean",
+    "imports": [
+      "SupplierChunks.Large.Values17",
+      "SupplierChunks.Large.Universe",
+      "SupplierChunks.Shared.PrimeRows"
+    ],
+    "sha256": "caaede2bdf47f41ec0ab74cdcf607ec44db9c253694f83e0d73fb16fdd17a7aa"
+  },
+  "SupplierChunks.Large.Table": {
+    "path": "SupplierChunks/Large/Table.lean",
+    "imports": [
+      "SupplierChunks.Large.Values00",
+      "SupplierChunks.Large.Values01",
+      "SupplierChunks.Large.Values02",
+      "SupplierChunks.Large.Values03",
+      "SupplierChunks.Large.Values04",
+      "SupplierChunks.Large.Values05",
+      "SupplierChunks.Large.Values06",
+      "SupplierChunks.Large.Values07",
+      "SupplierChunks.Large.Values08",
+      "SupplierChunks.Large.Values09",
+      "SupplierChunks.Large.Values10",
+      "SupplierChunks.Large.Values11",
+      "SupplierChunks.Large.Values12",
+      "SupplierChunks.Large.Values13",
+      "SupplierChunks.Large.Values14",
+      "SupplierChunks.Large.Values15",
+      "SupplierChunks.Large.Values16",
+      "SupplierChunks.Large.Values17",
+      "SupplierChunks.Shared.Lookup"
+    ],
+    "sha256": "be74ab8fdc70ffa1d09787e291371abdd316ffd12de616170639ba93f5ea89ea"
+  },
+  "SupplierChunks.Large.TreeEquality": {
+    "path": "SupplierChunks/Large/TreeEquality.lean",
+    "imports": [
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "b42ea960c75c91fb783645c6e71f4776cec3dff247b4ab24f7e06d421e5af3fd"
+  },
+  "SupplierChunks.Large.BlockBounds": {
+    "path": "SupplierChunks/Large/BlockBounds.lean",
+    "imports": [
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "6e5f4f4465e6da5233e13baaddb377191fed1d3dfc5a1b733bab0839aa7b4b8a"
+  },
+  "SupplierChunks.Large.ClosureSound": {
+    "path": "SupplierChunks/Large/ClosureSound.lean",
+    "imports": [
+      "SupplierChunks.Large.TreeEquality",
+      "SupplierChunks.Large.BlockBounds"
+    ],
+    "sha256": "dc3069c8c5a289b1680ae5e3e134f1d49233216e6b6eedffd209e5b917ce3906"
+  },
+  "SupplierChunks.Large.Bases": {
+    "path": "SupplierChunks/Large/Bases.lean",
+    "imports": [
+      "Mathlib.Data.Nat.Notation"
+    ],
+    "sha256": "6df8621b3742076f8dc89660b61ec5d3cd9890c82e7b534cedeb97b211464b06"
+  },
+  "SupplierChunks.Large.Closure00": {
+    "path": "SupplierChunks/Large/Closure00.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "51dfc4984c1e0d1d41719d18dba723bbd66446f564e9746605c23b8765161282"
+  },
+  "SupplierChunks.Large.Closure01": {
+    "path": "SupplierChunks/Large/Closure01.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "edf35ef588abc7df5b8b2c7f54240c91a6fcbe96c8b0f1e038498156fb94e79c"
+  },
+  "SupplierChunks.Large.Closure02": {
+    "path": "SupplierChunks/Large/Closure02.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "96430f5aa592ff480e2d66147055902c8ea235f3911833c100fa7c5947ae76e6"
+  },
+  "SupplierChunks.Large.Closure03": {
+    "path": "SupplierChunks/Large/Closure03.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "8c3820b77e1099a12f6d087b838c53bf392f2690dd665f421b670c7408af5867"
+  },
+  "SupplierChunks.Large.Closure04": {
+    "path": "SupplierChunks/Large/Closure04.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "ff921bb2451f2f79e98999ad2743ce2ab98755823653042901b6fdcc734c666d"
+  },
+  "SupplierChunks.Large.Closure05": {
+    "path": "SupplierChunks/Large/Closure05.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "aa5f4f9b96469b5b753b2bf5fe29995238594485e93f80cf0ea1a245be3efa0c"
+  },
+  "SupplierChunks.Large.Closure06": {
+    "path": "SupplierChunks/Large/Closure06.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "969659e8ac697eac230736ba42906a18a815af589c4869ac55a628250a58c22f"
+  },
+  "SupplierChunks.Large.Closure07": {
+    "path": "SupplierChunks/Large/Closure07.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "3ab32d662e19e6c6c342cee40628c0be970855b829cd792670d276ecb0d165ce"
+  },
+  "SupplierChunks.Large.Closure08": {
+    "path": "SupplierChunks/Large/Closure08.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "ee5e1e938e0534f84fd0ce34b6dd29c0715aaae688f5a52c27c7c937727bc037"
+  },
+  "SupplierChunks.Large.Closure09": {
+    "path": "SupplierChunks/Large/Closure09.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "6a42ab3a8781d0673e4f053c595b4da2226591c5cb6b88098685153f784c0bcc"
+  },
+  "SupplierChunks.Large.Closure10": {
+    "path": "SupplierChunks/Large/Closure10.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "6b45ecaeaa037b55b6ec87b28c2023c1d3476f45834ce4428442a78cb3f1beca"
+  },
+  "SupplierChunks.Large.Closure11": {
+    "path": "SupplierChunks/Large/Closure11.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "e47f833f664aa909c2b93de9643951fecf456cb68a1de5d712a385e7ef5671c3"
+  },
+  "SupplierChunks.Large.Closure12": {
+    "path": "SupplierChunks/Large/Closure12.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "82e8c9d86d5d0cc4d76bc9eccbd6074062b166a77243cfc5000b8cc23eaf7982"
+  },
+  "SupplierChunks.Large.Closure13": {
+    "path": "SupplierChunks/Large/Closure13.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "44d60a998d3bf449e87167159e7b87c7010d6d94fb29d694a29f17d7c4b20260"
+  },
+  "SupplierChunks.Large.Closure14": {
+    "path": "SupplierChunks/Large/Closure14.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "a7c62a7045b3452fb419d2616918936d3b09c10e3b44fbbd8e36a15140b17748"
+  },
+  "SupplierChunks.Large.Closure15": {
+    "path": "SupplierChunks/Large/Closure15.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "d49da4e1fc27ef24949bf0c55419551e1b013fbbdb5c9c3a543505bfa432b9f8"
+  },
+  "SupplierChunks.Large.Closure16": {
+    "path": "SupplierChunks/Large/Closure16.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "2826c51c8d59ec0959c01fa92cd6cd9f80e967e854ff6ad1031fa3ddec54c7bb"
+  },
+  "SupplierChunks.Large.Closure17": {
+    "path": "SupplierChunks/Large/Closure17.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "b3f3609956454f9dd69a376482dde6ed86b2b2939c4f657fb4f67b43cc82762d"
+  },
+  "SupplierChunks.Large.Closure18": {
+    "path": "SupplierChunks/Large/Closure18.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "c0fe0812b2a068a3ed2416a64b3206ce2330880aa6e6fe1b47b9b432f8972718"
+  },
+  "SupplierChunks.Large.Closure19": {
+    "path": "SupplierChunks/Large/Closure19.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "691b6331a96ea2ef701353cbc80d506e288783e86bf69dc0f7d94feb57a1bcd5"
+  },
+  "SupplierChunks.Large.Closure20": {
+    "path": "SupplierChunks/Large/Closure20.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "2b088ca96d396a17913b68a679ead0550894213bfcf8d6a85c6d9d8c6da4c53c"
+  },
+  "SupplierChunks.Large.Closure21": {
+    "path": "SupplierChunks/Large/Closure21.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "8c2ddf1aafb6e777c5c3206c41408a621b356b7d6ba8734e6b98a771b74b04af"
+  },
+  "SupplierChunks.Large.Closure22": {
+    "path": "SupplierChunks/Large/Closure22.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "27250170b58a4ce00cabf24a297270ca53a3eb4d29454a0fb69c962732680a70"
+  },
+  "SupplierChunks.Large.Closure23": {
+    "path": "SupplierChunks/Large/Closure23.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "4a581b231c69216b1b0eb55607d801d2819d0f10cda92d50a65a1763fffacb4f"
+  },
+  "SupplierChunks.Large.Closure24": {
+    "path": "SupplierChunks/Large/Closure24.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "e7c1db8c3996922f3fbf1dca2863c960e5a411aa131d942b97021386337d7960"
+  },
+  "SupplierChunks.Large.Closure25": {
+    "path": "SupplierChunks/Large/Closure25.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "54fcb95a3d6e27698f74852b8c8ff067462e526db866bec86d543f9091be6b89"
+  },
+  "SupplierChunks.Large.Closure26": {
+    "path": "SupplierChunks/Large/Closure26.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "77445adbc42582ae01e0cbfa08802435ed54da31999f486061624aef01a1635d"
+  },
+  "SupplierChunks.Large.Closure27": {
+    "path": "SupplierChunks/Large/Closure27.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "12931ae1cd7ec4174b3b0e2f78c55bf37cac7c8a71b61c3de2efcff382f0ea45"
+  },
+  "SupplierChunks.Large.Closure28": {
+    "path": "SupplierChunks/Large/Closure28.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "85e3907d3a763dce74bd97e93cf949326e2956a58c2d129301d9d33735354e69"
+  },
+  "SupplierChunks.Large.Closure29": {
+    "path": "SupplierChunks/Large/Closure29.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "65f85b245c895c58b4e4f5b313a1e38f69c673fdd07a653cd38173a14013f97b"
+  },
+  "SupplierChunks.Large.Closure30": {
+    "path": "SupplierChunks/Large/Closure30.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "50927e65997a34ae7bcd1fec9a366b38c838f4e273c45e95746a8d7073f7de7e"
+  },
+  "SupplierChunks.Large.Closure31": {
+    "path": "SupplierChunks/Large/Closure31.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "a2359d65ee0f1ebb222e189b5b22a0b9c3500826731f26b78bb682045bd47b43"
+  },
+  "SupplierChunks.Large.Closure32": {
+    "path": "SupplierChunks/Large/Closure32.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "76f8d2d6156f792086da3192cca6b804964e1dc98848fc6152f1eadf2a0e6ea8"
+  },
+  "SupplierChunks.Large.Closure33": {
+    "path": "SupplierChunks/Large/Closure33.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "fee2b65db9c002939ba50267706a3985fd57bdf48fe7b9c205430ed64aa128e3"
+  },
+  "SupplierChunks.Large.Closure34": {
+    "path": "SupplierChunks/Large/Closure34.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "03986052965e5e30a7d31b29d18776f0b57a91c5097be3baf31681b246bcb8d1"
+  },
+  "SupplierChunks.Large.Closure35": {
+    "path": "SupplierChunks/Large/Closure35.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "9cae91900d7b71645e1a00dc2cae714fa1e9989b81f972a3a86d5c0cca699512"
+  },
+  "SupplierChunks.Large.Closure36": {
+    "path": "SupplierChunks/Large/Closure36.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "2cdbb99caec936896d4a93308b122dfe386c18565535279c7778ddf936355f64"
+  },
+  "SupplierChunks.Large.Closure37": {
+    "path": "SupplierChunks/Large/Closure37.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "bf4365805ab9de925651c9d2849b4719f52dd4fc3e7e9dbd00805e0b4bed4557"
+  },
+  "SupplierChunks.Large.Closure38": {
+    "path": "SupplierChunks/Large/Closure38.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "442290238468fdc0074012395d8c9f521cb85949127175a76ffc1b2f237d6658"
+  },
+  "SupplierChunks.Large.Closure39": {
+    "path": "SupplierChunks/Large/Closure39.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "112c9c01d6462acee75bcb3e98e69857f6354c55a4604b30016abc143fa65df0"
+  },
+  "SupplierChunks.Large.Closure40": {
+    "path": "SupplierChunks/Large/Closure40.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "bc825e873d4f543d10a42243484c3506046d43e9b74f7034aea33111414c5892"
+  },
+  "SupplierChunks.Large.Closure41": {
+    "path": "SupplierChunks/Large/Closure41.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "95b18a07cb1e03a800e713c5ada9b48bb6807ea42b2e0f07418bcde456f3d903"
+  },
+  "SupplierChunks.Large.Closure42": {
+    "path": "SupplierChunks/Large/Closure42.lean",
+    "imports": [
+      "SupplierChunks.Large.Bases",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "3e87482d971b39e1755838226982c98b03b098e2b97fe59a9ae277f6986bce91"
+  },
+  "SupplierChunks.Large.SmoothCover": {
+    "path": "SupplierChunks/Large/SmoothCover.lean",
+    "imports": [
+      "SupplierChunks.Large.ClosureSound",
+      "SupplierChunks.Shared.Cover",
+      "SupplierChunks.Large.Closure00",
+      "SupplierChunks.Large.Closure01",
+      "SupplierChunks.Large.Closure02",
+      "SupplierChunks.Large.Closure03",
+      "SupplierChunks.Large.Closure04",
+      "SupplierChunks.Large.Closure05",
+      "SupplierChunks.Large.Closure06",
+      "SupplierChunks.Large.Closure07",
+      "SupplierChunks.Large.Closure08",
+      "SupplierChunks.Large.Closure09",
+      "SupplierChunks.Large.Closure10",
+      "SupplierChunks.Large.Closure11",
+      "SupplierChunks.Large.Closure12",
+      "SupplierChunks.Large.Closure13",
+      "SupplierChunks.Large.Closure14",
+      "SupplierChunks.Large.Closure15",
+      "SupplierChunks.Large.Closure16",
+      "SupplierChunks.Large.Closure17",
+      "SupplierChunks.Large.Closure18",
+      "SupplierChunks.Large.Closure19",
+      "SupplierChunks.Large.Closure20",
+      "SupplierChunks.Large.Closure21",
+      "SupplierChunks.Large.Closure22",
+      "SupplierChunks.Large.Closure23",
+      "SupplierChunks.Large.Closure24",
+      "SupplierChunks.Large.Closure25",
+      "SupplierChunks.Large.Closure26",
+      "SupplierChunks.Large.Closure27",
+      "SupplierChunks.Large.Closure28",
+      "SupplierChunks.Large.Closure29",
+      "SupplierChunks.Large.Closure30",
+      "SupplierChunks.Large.Closure31",
+      "SupplierChunks.Large.Closure32",
+      "SupplierChunks.Large.Closure33",
+      "SupplierChunks.Large.Closure34",
+      "SupplierChunks.Large.Closure35",
+      "SupplierChunks.Large.Closure36",
+      "SupplierChunks.Large.Closure37",
+      "SupplierChunks.Large.Closure38",
+      "SupplierChunks.Large.Closure39",
+      "SupplierChunks.Large.Closure40",
+      "SupplierChunks.Large.Closure41",
+      "SupplierChunks.Large.Closure42"
+    ],
+    "sha256": "28c64344e084f283b76669356927883c87250093612c2d0a4a3a9151c0b2ba7c"
+  },
+  "SupplierChunks.Large.AllPrimeRows": {
+    "path": "SupplierChunks/Large/AllPrimeRows.lean",
+    "imports": [
+      "SupplierChunks.Large.PrimeRows00",
+      "SupplierChunks.Large.PrimeRows01",
+      "SupplierChunks.Large.PrimeRows02",
+      "SupplierChunks.Large.PrimeRows03",
+      "SupplierChunks.Large.PrimeRows04",
+      "SupplierChunks.Large.PrimeRows05",
+      "SupplierChunks.Large.PrimeRows06",
+      "SupplierChunks.Large.PrimeRows07",
+      "SupplierChunks.Large.PrimeRows08",
+      "SupplierChunks.Large.PrimeRows09",
+      "SupplierChunks.Large.PrimeRows10",
+      "SupplierChunks.Large.PrimeRows11",
+      "SupplierChunks.Large.PrimeRows12",
+      "SupplierChunks.Large.PrimeRows13",
+      "SupplierChunks.Large.PrimeRows14",
+      "SupplierChunks.Large.PrimeRows15",
+      "SupplierChunks.Large.PrimeRows16",
+      "SupplierChunks.Large.PrimeRows17",
+      "SupplierChunks.Large.Table"
+    ],
+    "sha256": "15ff90c93cad0b89733580b32d8a18714f7c059332558994cff9db03240f957c"
+  },
+  "SupplierChunks.Large.AllowedBases": {
+    "path": "SupplierChunks/Large/AllowedBases.lean",
+    "imports": [
+      "SupplierChunks.Large.Universe",
+      "SupplierChunks.Large.Bases"
+    ],
+    "sha256": "3782d36b2d53aaf5143a3a59e15214bac816c666109be82947344c0951e0184e"
+  },
+  "SupplierChunks.Large.Support": {
+    "path": "SupplierChunks/Large/Support.lean",
+    "imports": [
+      "SupplierChunks.Shared.Types",
+      "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R3_H2_R3_H3_R1_H3_R1",
+      "SupplierChunks.Large.SmoothCover",
+      "SupplierChunks.Large.AllPrimeRows",
+      "SupplierChunks.Large.AllowedBases"
+    ],
+    "sha256": "c2d31dc6282e5b544620aa25a44fdcb7f6a00e11dea1cb3ae8c4618bc14c4678"
+  },
+  "SupplierChunks.Large.WitnessPrimes00": {
+    "path": "SupplierChunks/Large/WitnessPrimes00.lean",
+    "imports": [
+      "Mathlib.Tactic.NormNum.Prime",
+      "Mathlib.Data.Nat.Prime.Basic"
+    ],
+    "sha256": "a7faed7ba8f0aa6ff20eb23b27b298d9db37bc1a2d59fc17918d64a53dfc53f0"
+  },
+  "SupplierChunks.Large.WitnessPrimes01": {
+    "path": "SupplierChunks/Large/WitnessPrimes01.lean",
+    "imports": [
+      "Mathlib.Tactic.NormNum.Prime",
+      "Mathlib.Data.Nat.Prime.Basic"
+    ],
+    "sha256": "212fc5ddf98ff518241974412048c2e1f51a48948eb2682ccf5843df75de3c16"
+  },
+  "SupplierChunks.Large.WitnessPrimes02": {
+    "path": "SupplierChunks/Large/WitnessPrimes02.lean",
+    "imports": [
+      "Mathlib.Tactic.NormNum.Prime",
+      "Mathlib.Data.Nat.Prime.Basic"
+    ],
+    "sha256": "5d3b78407f80e212963b3bf7f7d3b37d9eb5317118df675445be1a500bca073f"
+  },
+  "SupplierChunks.Large.WitnessPrimes03": {
+    "path": "SupplierChunks/Large/WitnessPrimes03.lean",
+    "imports": [
+      "Mathlib.Tactic.NormNum.Prime",
+      "Mathlib.Data.Nat.Prime.Basic"
+    ],
+    "sha256": "db14b8b2ff3d0d1ba93e0b279096801a9604455e97ffc8340e61fd7a310de837"
+  },
+  "SupplierChunks.Large.WitnessPrimes04": {
+    "path": "SupplierChunks/Large/WitnessPrimes04.lean",
+    "imports": [
+      "Mathlib.Tactic.NormNum.Prime",
+      "Mathlib.Data.Nat.Prime.Basic"
+    ],
+    "sha256": "6a3248137dc1d654ac1f9b5fc557588e99883a35a6226c91741ae5d7c645d1b9"
+  },
+  "SupplierChunks.Large.WitnessPrimes05": {
+    "path": "SupplierChunks/Large/WitnessPrimes05.lean",
+    "imports": [
+      "Mathlib.Tactic.NormNum.Prime",
+      "Mathlib.Data.Nat.Prime.Basic"
+    ],
+    "sha256": "b2e4d1ecf527f5cc04bc0f5c7403ccf967450e85a242d9f375b478d62737326f"
+  },
+  "SupplierChunks.Large.WitnessPrimes06": {
+    "path": "SupplierChunks/Large/WitnessPrimes06.lean",
+    "imports": [
+      "Mathlib.Tactic.NormNum.Prime",
+      "Mathlib.Data.Nat.Prime.Basic"
+    ],
+    "sha256": "641219203194d06259821476af5450551b1112ff50e4a349322ef8e1de89813c"
+  },
+  "SupplierChunks.Large.WitnessPrimes07": {
+    "path": "SupplierChunks/Large/WitnessPrimes07.lean",
+    "imports": [
+      "Mathlib.Tactic.NormNum.Prime",
+      "Mathlib.Data.Nat.Prime.Basic"
+    ],
+    "sha256": "e532f50275a69aca5c2884fba9f1dd058b80053aca140bfa23c1d3d27dd03d93"
+  },
+  "SupplierChunks.Large.WitnessPrimes08": {
+    "path": "SupplierChunks/Large/WitnessPrimes08.lean",
+    "imports": [
+      "Mathlib.Tactic.NormNum.Prime",
+      "Mathlib.Data.Nat.Prime.Basic"
+    ],
+    "sha256": "15be6c416a817fca6c501b2512d196d54f47b254ca07960182b4cb8641d94169"
+  },
+  "SupplierChunks.Large.WitnessPrimes09": {
+    "path": "SupplierChunks/Large/WitnessPrimes09.lean",
+    "imports": [
+      "Mathlib.Tactic.NormNum.Prime",
+      "Mathlib.Data.Nat.Prime.Basic"
+    ],
+    "sha256": "a1b68990b861cd462e15f6f833171b9b505caa18feaab9de320d9843d6ec6fdf"
+  },
+  "SupplierChunks.Large.WitnessPrimes10": {
+    "path": "SupplierChunks/Large/WitnessPrimes10.lean",
+    "imports": [
+      "Mathlib.Tactic.NormNum.Prime",
+      "Mathlib.Data.Nat.Prime.Basic"
+    ],
+    "sha256": "860d47f02ed66d9668c4873511948b03bbb9dc688a22f29cd342027f2603a8d1"
+  },
+  "SupplierChunks.Large.WitnessPrimes11": {
+    "path": "SupplierChunks/Large/WitnessPrimes11.lean",
+    "imports": [
+      "Mathlib.Tactic.NormNum.Prime",
+      "Mathlib.Data.Nat.Prime.Basic"
+    ],
+    "sha256": "5b587155773fb8982ada9fdcade143e70b732ed2a6987432f9df4c4689e37c67"
+  },
+  "SupplierChunks.Large.WitnessPrimes12": {
+    "path": "SupplierChunks/Large/WitnessPrimes12.lean",
+    "imports": [
+      "Mathlib.Tactic.NormNum.Prime",
+      "Mathlib.Data.Nat.Prime.Basic"
+    ],
+    "sha256": "608405dba3ff43d0063228274cb9c34bff49c1b42e80496f24657614ff359eaa"
+  },
+  "SupplierChunks.Large.WitnessPrimes13": {
+    "path": "SupplierChunks/Large/WitnessPrimes13.lean",
+    "imports": [
+      "Mathlib.Tactic.NormNum.Prime",
+      "Mathlib.Data.Nat.Prime.Basic"
+    ],
+    "sha256": "a631ce139106ff77ee5e1c07aa12f342b753578e020552949e4b9c513b7b42b5"
+  },
+  "SupplierChunks.Large.WitnessPrimes14": {
+    "path": "SupplierChunks/Large/WitnessPrimes14.lean",
+    "imports": [
+      "Mathlib.Tactic.NormNum.Prime",
+      "Mathlib.Data.Nat.Prime.Basic"
+    ],
+    "sha256": "21409680a267b0cea2bd13f62afd30792ab7d53c62d0c78c9835290c6eb73f9a"
+  },
+  "SupplierChunks.Large.WitnessPrimes": {
+    "path": "SupplierChunks/Large/WitnessPrimes.lean",
+    "imports": [
+      "SupplierChunks.Large.CutSpec",
+      "SupplierChunks.Large.WitnessPrimes00",
+      "SupplierChunks.Large.WitnessPrimes01",
+      "SupplierChunks.Large.WitnessPrimes02",
+      "SupplierChunks.Large.WitnessPrimes03",
+      "SupplierChunks.Large.WitnessPrimes04",
+      "SupplierChunks.Large.WitnessPrimes05",
+      "SupplierChunks.Large.WitnessPrimes06",
+      "SupplierChunks.Large.WitnessPrimes07",
+      "SupplierChunks.Large.WitnessPrimes08",
+      "SupplierChunks.Large.WitnessPrimes09",
+      "SupplierChunks.Large.WitnessPrimes10",
+      "SupplierChunks.Large.WitnessPrimes11",
+      "SupplierChunks.Large.WitnessPrimes12",
+      "SupplierChunks.Large.WitnessPrimes13",
+      "SupplierChunks.Large.WitnessPrimes14"
+    ],
+    "sha256": "46c45aa1131f600b3eab40005d035fa7b36e417ed1541267fd2f123fa792852f"
+  },
+  "SupplierChunks.Large.Inequality": {
+    "path": "SupplierChunks/Large/Inequality.lean",
+    "imports": [
+      "SupplierChunks.Large.CutSpec",
+      "Mathlib"
+    ],
+    "sha256": "1acce7e3deca9eca94e079a12e5078da2e64dfd401bba7ab66f2248f6d02abd9"
+  },
+  "SupplierChunks.Large.Impossible": {
+    "path": "SupplierChunks/Large/Impossible.lean",
+    "imports": [
+      "SupplierChunks.Large.WitnessPrimes",
+      "SupplierChunks.Large.Inequality",
+      "SupplierChunks.Shared.UpperTail",
+      "SupplierChunks.Shared.Balance"
+    ],
+    "sha256": "d6a687f4cd09f7cd2cfee757157472cb3cf8b09b76ec744d315d988ae6e80be2"
+  },
+  "SupplierChunks.Large.Case01": {
+    "path": "SupplierChunks/Large/Case01.lean",
+    "imports": [
+      "SupplierChunks.Large.CutSpec"
+    ],
+    "sha256": "cfb9b8bb6dc6c2b393f931ead277f71a9211b1d3115beceb52bf069cafc377d0"
+  },
+  "SupplierChunks.Large.Case02": {
+    "path": "SupplierChunks/Large/Case02.lean",
+    "imports": [
+      "SupplierChunks.Large.CutSpec"
+    ],
+    "sha256": "5b23eccbd918e5ad01bfc9cd889c7ebe73f48124e314021d0a365c709493d52a"
+  },
+  "SupplierChunks.Large.Case03": {
+    "path": "SupplierChunks/Large/Case03.lean",
+    "imports": [
+      "SupplierChunks.Large.CutSpec"
+    ],
+    "sha256": "b16e04eb9db339e5e1d7602e25666c02f864e5494a876723be52f1dc0d509f32"
+  },
+  "SupplierChunks.Large.Case04": {
+    "path": "SupplierChunks/Large/Case04.lean",
+    "imports": [
+      "SupplierChunks.Large.CutSpec"
+    ],
+    "sha256": "cb40e7e4fb73a94d7a60d8dc79709c3ab040b50c52e40592d7a33de187be5e0f"
+  },
+  "SupplierChunks.Large.Case05": {
+    "path": "SupplierChunks/Large/Case05.lean",
+    "imports": [
+      "SupplierChunks.Large.CutSpec"
+    ],
+    "sha256": "277508ac39d4137df312f08a6208dff44ecc025994490d91438a379d3732a37a"
+  },
+  "SupplierChunks.Large.Case06": {
+    "path": "SupplierChunks/Large/Case06.lean",
+    "imports": [
+      "SupplierChunks.Large.CutSpec"
+    ],
+    "sha256": "8d4c7aa69fd005db12d74e05d9784e67605d0152c3b74d9515464cc6a3c96ca6"
+  },
+  "SupplierChunks.Large.Case07": {
+    "path": "SupplierChunks/Large/Case07.lean",
+    "imports": [
+      "SupplierChunks.Large.CutSpec"
+    ],
+    "sha256": "da70006c1fac89caed613a3c78f45f63c2265e231aef93c28a39b2744c13a819"
+  },
+  "SupplierChunks.Large.Case08": {
+    "path": "SupplierChunks/Large/Case08.lean",
+    "imports": [
+      "SupplierChunks.Large.CutSpec"
+    ],
+    "sha256": "6cc13e8a535c5ac7211ec4035887c0450077d003c04da2c084fffa4064a505b0"
+  },
+  "SupplierChunks.Large.Case09": {
+    "path": "SupplierChunks/Large/Case09.lean",
+    "imports": [
+      "SupplierChunks.Large.CutSpec"
+    ],
+    "sha256": "086e9819da1ab59b8b41ee51c4fe4f225206dd3ae6cd121f6dae3076c9e7abc9"
+  },
+  "SupplierChunks.Large.Case10": {
+    "path": "SupplierChunks/Large/Case10.lean",
+    "imports": [
+      "SupplierChunks.Large.CutSpec"
+    ],
+    "sha256": "4d168408c79b7c423ff3efe98e1f83ac0d51fae167e41e7530443eaafcf783e9"
+  },
+  "SupplierChunks.Large.Case11": {
+    "path": "SupplierChunks/Large/Case11.lean",
+    "imports": [
+      "SupplierChunks.Large.CutSpec"
+    ],
+    "sha256": "02d685ae3fb03203e8eb3d443727a04711c75528ace083f9b75ae3598d27ff21"
+  },
+  "SupplierChunks.Large.Case12": {
+    "path": "SupplierChunks/Large/Case12.lean",
+    "imports": [
+      "SupplierChunks.Large.CutSpec"
+    ],
+    "sha256": "50f7833a7b191f40a07a9a5161c4b7b1f13406d610f13129df61f5722acc531a"
+  },
+  "SupplierChunks.Large.Case13": {
+    "path": "SupplierChunks/Large/Case13.lean",
+    "imports": [
+      "SupplierChunks.Large.CutSpec"
+    ],
+    "sha256": "464a1ce4a06d5ce06029e186a457056126c3e57db192555c5c36a09058be493f"
+  },
+  "SupplierChunks.Large.Case14": {
+    "path": "SupplierChunks/Large/Case14.lean",
+    "imports": [
+      "SupplierChunks.Large.CutSpec"
+    ],
+    "sha256": "4d3cbe396c41790729519d5c9e31ad8311ae7aebfa0ce3d79095a327d3709f49"
+  },
+  "SupplierChunks.Large.Case15": {
+    "path": "SupplierChunks/Large/Case15.lean",
+    "imports": [
+      "SupplierChunks.Large.CutSpec"
+    ],
+    "sha256": "37396590a03daa94b51b5125af7800197e4bcdb7ada23e7584f5217a531748fb"
+  },
+  "SupplierChunks.Large.Case16": {
+    "path": "SupplierChunks/Large/Case16.lean",
+    "imports": [
+      "SupplierChunks.Large.CutSpec"
+    ],
+    "sha256": "8412cccd7c805280940c5377f31c2e3b7e305c2df8dc50a3c7fa4088efe16f3f"
+  },
+  "SupplierChunks.Large.Case17": {
+    "path": "SupplierChunks/Large/Case17.lean",
+    "imports": [
+      "SupplierChunks.Large.CutSpec"
+    ],
+    "sha256": "2d22f87192a351bc30c4f78f82137d2356a9c0fb087ab742c8c6c6567765ed4b"
+  },
+  "SupplierChunks.Large.Result": {
+    "path": "SupplierChunks/Large/Result.lean",
+    "imports": [
+      "SupplierChunks.Large.Support",
+      "SupplierChunks.Large.Impossible",
+      "SupplierChunks.Large.Case01",
+      "SupplierChunks.Large.Case02",
+      "SupplierChunks.Large.Case03",
+      "SupplierChunks.Large.Case04",
+      "SupplierChunks.Large.Case05",
+      "SupplierChunks.Large.Case06",
+      "SupplierChunks.Large.Case07",
+      "SupplierChunks.Large.Case08",
+      "SupplierChunks.Large.Case09",
+      "SupplierChunks.Large.Case10",
+      "SupplierChunks.Large.Case11",
+      "SupplierChunks.Large.Case12",
+      "SupplierChunks.Large.Case13",
+      "SupplierChunks.Large.Case14",
+      "SupplierChunks.Large.Case15",
+      "SupplierChunks.Large.Case16",
+      "SupplierChunks.Large.Case17"
+    ],
+    "sha256": "548f28fef68a1d28e7126ad8059eb13aecd394e6533268ce7375c3a392b20bcc"
+  },
+  "SupplierChunks.Triple": {
+    "path": "SupplierChunks/Triple.lean",
+    "imports": [
+      "SupplierChunks.Small.Result",
+      "SupplierChunks.Large.Result"
+    ],
+    "sha256": "301b3adec6e0e8603922b7454c8f277cf3ef56f274ff5b4fbe938b39f62e642f"
+  },
+  "SupplierChunks.FinalNumbers": {
+    "path": "SupplierChunks/FinalNumbers.lean",
+    "imports": [
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+      "Mathlib.Data.Rat.Cast.Order"
+    ],
+    "sha256": "e147850fb583c95960979a6cf02756170dffd11e6420491887495a45dcd5599a"
+  },
+  "SupplierChunks.Final": {
+    "path": "SupplierChunks/Final.lean",
+    "imports": [
+      "SupplierChunks.Triple",
+      "SupplierChunks.Shared.Balance",
+      "SupplierChunks.FinalNumbers"
+    ],
+    "sha256": "a74fbf9e916cd31c630735e18b1246e8bdd121a36d35c3dc101e3260ad490a06"
+  },
+  "SupplierChunks.AuditSplit": {
+    "path": "SupplierChunks/AuditSplit.lean",
+    "imports": [
+      "SupplierChunks.Small.Result"
+    ],
+    "sha256": "c35f8de81024483483f53a12caf5b584c90fdb87cff64f84bd2f0a9ea9f7136d"
+  },
+  "SupplierChunks.Audit": {
+    "path": "SupplierChunks/Audit.lean",
+    "imports": [
+      "SupplierChunks.Final"
+    ],
+    "sha256": "c8b8345f61356ac64e9508df3600a3de24f1267840a0bcde4ca6479144793021"
+  }
+}

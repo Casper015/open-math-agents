@@ -1,0 +1,16 @@
+{
+  "max_a": 43,
+  "envelope": "15621861/7813120",
+  "solutions": [
+    6,
+    60,
+    90,
+    87360
+  ],
+  "partitions": 281,
+  "divisors": 326028,
+  "integral_pairs": 8,
+  "largest_tested_power": 9,
+  "max_smaller_limit": 6,
+  "odd_X_tried": 137
+}
